@@ -2,8 +2,8 @@ import requests
 from groq import Groq
 import streamlit as st
 
-NEWS_KEY = "your_newsapi_key_here"
-GROQ_KEY = "your_groq_key_here"
+NEWS_KEY = st.secrets["NEWS_KEY"]
+GROQ_KEY = st.secrets["GROQ_KEY"]
 st.title("AI News Summarizer")
 st.write("Top headlines summarized by AI")
 
